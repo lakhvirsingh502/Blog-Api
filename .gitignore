@@ -1,0 +1,22 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+env/
+
+# Environment variables
+.env
+
+# Database (if using sqlite)
+*.db
+*.sqlite3
+
+# IDE files
+.vscode/
+.idea/
+
+# Mac system files
+.DS_Store
